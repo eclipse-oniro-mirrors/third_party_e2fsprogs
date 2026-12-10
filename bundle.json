@@ -31,7 +31,9 @@
             "third_party": []
         },
         "build": {
-            "sub_component": [],
+            "sub_component": [
+                "//third_party/e2fsprogs:e2fsprogs"
+            ],
             "inner_kits": [
                 {
                     "header": {
